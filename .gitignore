@@ -1,0 +1,27 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+venv/
+.venv/
+backend/.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.sqlite3
+backend/private_storage/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local

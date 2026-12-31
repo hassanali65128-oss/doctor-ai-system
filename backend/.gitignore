@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+.venv*/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+private_storage/
+
+# Logs & local DB
+*.log
+*.sqlite3
